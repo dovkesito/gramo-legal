@@ -9,7 +9,7 @@
 <body>
 
 <h1>Política de Privacidad de Gramo</h1>
-<p class="fecha">Última actualización: 6 de octubre de 2026</p>
+<p class="fecha">Última actualización: 14 de octubre de 2026</p>
 
 <p>Gramo es una aplicación que compara precios y valores nutricionales de productos de
 supermercado para ayudarte a montar la compra más barata que cumpla tus objetivos de
@@ -76,6 +76,15 @@ primera vez y del que guardamos la fecha. <strong>Nunca apunta enfermedades</str
 <strong>Cuenta → «Lo que Gramín sabe de ti»</strong>. Al retirar el permiso se borran
 las alergias guardadas.</p>
 
+<h3>Suscripción Gramo Pro</h3>
+<p>Gramo tiene una suscripción de pago opcional, <strong>Gramo Pro</strong>. Si te
+suscribes, guardamos en tu cuenta el <strong>estado de tu plan</strong>: si está activo,
+hasta qué fecha, qué modalidad elegiste (mensual o anual) y si se va a renovar. Es lo único
+que sabemos de la compra. <strong>No vemos ni guardamos los datos de tu tarjeta ni de tu
+método de pago</strong>: el cobro lo realiza Google Play o la App Store, y la compra la
+procesa por nosotros RevenueCat (ver punto 5). Para suscribirte necesitas una cuenta, porque
+el plan se asocia a ella.</p>
+
 <h3>Datos técnicos cuando algo falla</h3>
 <p>Si la app se cierra sola o encuentra un error, se genera un informe técnico con el modelo
 de tu móvil, la versión del sistema operativo, la versión de Gramo, el error concreto y las
@@ -86,7 +95,7 @@ el detalle está en el punto 5.</p>
 <ul>
   <li>Ubicación, contactos, cámara, micrófono ni ficheros de tu dispositivo.</li>
   <li>Identificadores publicitarios ni cookies de seguimiento.</li>
-  <li>Datos de pago: Gramo es gratuita y no procesa ningún cobro.</li>
+  <li>Datos de pago: no los recibimos. Si te suscribes a Gramo Pro, el cobro lo hace Google Play o la App Store.</li>
 </ul>
 
 <h2>3. Dónde se guardan</h2>
@@ -161,6 +170,11 @@ el detalle está en el punto 5.</p>
       <td>Consentimiento — art. 6.1.a</td>
     </tr>
     <tr>
+      <td>Estado de tu suscripción Gramo Pro (activa o no, fecha de fin, modalidad)</td>
+      <td>Darte acceso a las funciones de pago (Gramín, observaciones, micronutrientes) mientras la tengas</td>
+      <td>Ejecución de un contrato — art. 6.1.b</td>
+    </tr>
+    <tr>
       <td>Informes de fallos (modelo de móvil, versión y error técnico)</td>
       <td>Detectar y corregir errores que hacen que la app falle</td>
       <td>Interés legítimo — art. 6.1.f</td>
@@ -176,8 +190,9 @@ realizado antes de la retirada.</p>
 
 <h2>5. Quién más trata tus datos</h2>
 
-<p>No vendemos, alquilamos ni cedemos tus datos a nadie. Solo intervienen tres proveedores,
-y únicamente como encargados del tratamiento por cuenta nuestra:</p>
+<p>No vendemos, alquilamos ni cedemos tus datos a nadie. Solo intervienen cuatro proveedores,
+como encargados del tratamiento por cuenta nuestra (además de Google y Apple, que cobran la
+suscripción por su cuenta, como se explica más abajo):</p>
 
 <h3>Supabase — base de datos y autenticación</h3>
 <p>Aloja tu cuenta y la copia sincronizada de tus datos. Los servidores están en
@@ -231,6 +246,18 @@ invisible para nosotros y no llegaríamos a corregirlo nunca.</p>
   aunque una versión futura de Sentry cambiara sus valores por defecto.</li>
 </ul>
 
+<h3>RevenueCat — gestión de suscripciones</h3>
+<p>Si te suscribes a Gramo Pro, RevenueCat, Inc. (<strong>Estados Unidos</strong>) valida
+la compra con Google Play o la App Store y nos avisa de si tu suscripción está activa. Recibe
+el <strong>identificador de tu cuenta de Gramo</strong> (un código aleatorio, no tu correo
+ni tu nombre) y los datos técnicos de la compra que le facilita la tienda. Es una
+transferencia internacional de datos, amparada en las cláusulas contractuales tipo aprobadas
+por la Comisión Europea. Si nunca te suscribes, no se le envía nada. Cuando <a href="borrar-cuenta.html">borras tu
+cuenta</a>, pedimos a RevenueCat que elimine también tu registro.</p>
+
+<p>Google Play (Google) y la App Store (Apple) tratan los datos del pago como responsables
+propios, según sus políticas de privacidad; nosotros no accedemos a ellos.</p>
+
 <h2>6. Cuánto tiempo los conservamos</h2>
 
 <ul>
@@ -239,7 +266,12 @@ invisible para nosotros y no llegaríamos a corregirlo nunca.</p>
   <li><strong>Datos en modo invitado:</strong> hasta que desinstales la app o borres sus
   datos desde los ajustes de tu móvil.</li>
   <li><strong>Texto enviado a NVIDIA</strong> (observaciones, chat y listas importadas):
-  nosotros no lo almacenamos. Se usa para generar la respuesta y se descarta.</li>
+  nosotros no lo almacenamos. Se usa para generar la respuesta y se descarta. Al recibir
+  cada petición, nuestro servidor consulta si tu cuenta tiene Gramo Pro; solo lo usa para
+  dar o negar el acceso y no lo guarda junto al texto.</li>
+  <li><strong>Estado de la suscripción:</strong> mientras tu cuenta exista; se elimina al
+  borrarla. Borrar la cuenta <strong>no cancela la suscripción</strong>: eso se hace desde
+  los ajustes de suscripciones de Google Play o de la App Store, y conviene hacerlo antes.</li>
   <li><strong>Recuerdos de Gramín:</strong> hasta que los borres desde Cuenta → «Lo que
   Gramín sabe de ti», retires el permiso (las alergias) o borres la cuenta.</li>
   <li><strong>Historial del chat de Gramín:</strong> solo en tu móvil, los últimos 40
@@ -293,7 +325,7 @@ dentro de la app antes de aplicarlo.</p>
 
 <footer>
 <p><a href="index.html">Inicio</a> · <a href="terminos.html">Términos de uso</a> ·
-<a href="borrar-cuenta.html">Borrar mi cuenta</a></p>
+<a href="borrar-cuenta.html">Borrar mi cuenta</a> · <a href="aviso-legal.html">Aviso legal</a></p>
 </footer>
 
 </body>

@@ -9,7 +9,7 @@
 <body>
 
 <h1>Política de Privacidad de Gramo</h1>
-<p class="fecha">Última actualización: 31 de diciembre de 2026</p>
+<p class="fecha">Última actualización: 1 de enero de 2027</p>
 
 <p>Gramo es una aplicación que compara precios y valores nutricionales de productos de
 supermercado para ayudarte a montar la compra más barata que cumpla tus objetivos de
@@ -91,6 +91,31 @@ de tu móvil, la versión del sistema operativo, la versión de Gramo, el error 
 últimas pantallas que visitaste. <strong>No incluye tu identidad ni tus datos personales</strong>;
 el detalle está en el punto 5.</p>
 
+<h3>Estadísticas de uso</h3>
+<p>Para saber qué partes de Gramo se usan y cuánta gente vuelve, la app apunta en nuestra
+base de datos algunas acciones sueltas: que la abres, que creas una cuenta, que buscas, que
+ves un producto, que montas una cesta o añades algo a ella, y qué haces en el chat de Gramín
+(qué tipo de respuesta recibes, si aplicas o descartas una propuesta, si das o niegas un
+permiso).</p>
+<p>Cada registro lleva la acción, la fecha, el sistema (Android, iOS o web), la versión de
+Gramo y, según el caso, el producto y el supermercado que miras o lo que tardó Gramín en
+responder. Lleva también un <strong>código aleatorio del dispositivo</strong>, que la app
+crea la primera vez que la abres y guarda en tu móvil (en la versión para ordenador, en el
+almacenamiento del navegador): sirve para contar móviles distintos sin saber de quién son.
+Si tienes la sesión iniciada, el registro queda asociado además a tu usuario.</p>
+<p><strong>Nunca se apunta lo que escribes</strong>: de una búsqueda se guarda cuántas letras
+tiene, no qué buscaste, y del chat no se guardan ni tus mensajes ni las respuestas. Tampoco
+tu correo, tu nombre, tu dirección IP ni tus datos de salud. No se usa para publicidad ni se
+comparte con nadie.</p>
+
+<h3>Si visitas gramo.dev</h3>
+<p>La web cuenta las visitas a la portada y a la página de descarga y los clics en los
+botones de Google Play y la App Store, junto con la etiqueta del enlace por el que llegaste
+(por ejemplo, el de una de nuestras cuentas de TikTok), para saber qué redes traen
+descargas. <strong>No usa cookies ni guarda nada en tu navegador</strong>: cada visita lleva
+un código aleatorio que solo existe mientras tienes la página abierta, y no guardamos tu
+dirección IP.</p>
+
 <h3>Qué NO recogemos</h3>
 <ul>
   <li>Ubicación, contactos, cámara, micrófono ni ficheros de tu dispositivo.</li>
@@ -104,9 +129,10 @@ el detalle está en el punto 5.</p>
 
 <ul>
   <li><strong>Sin cuenta (modo invitado).</strong> Todo lo anterior se guarda únicamente en
-  el almacenamiento local de tu móvil. Si desinstalas la app, desaparece. Las dos excepciones
+  el almacenamiento local de tu móvil. Si desinstalas la app, desaparece. Las excepciones
   son el texto que se envía al servicio de IA (observaciones, chat de Gramín y listas
-  importadas) y los informes de fallos, que se explican en el punto 5.</li>
+  importadas) y los informes de fallos, que se explican en el punto 5, y las estadísticas de uso, que
+se guardan en nuestra base de datos sin ningún dato de tu cuenta (ver punto 2).</li>
   <li><strong>El historial del chat de Gramín</strong> se guarda <strong>solo en tu
   móvil</strong>, tengas cuenta o no: nunca se copia a nuestra base de datos. Lo que sí se
   sincroniza con tu cuenta son los recuerdos de Gramín, para que te conozca en tus otros
@@ -179,7 +205,17 @@ el detalle está en el punto 5.</p>
       <td>Detectar y corregir errores que hacen que la app falle</td>
       <td>Interés legítimo — art. 6.1.f</td>
     </tr>
-  </tbody>
+<tr>
+<td>Estadísticas de uso de la app (acciones, código aleatorio del dispositivo y, con sesión, tu usuario)</td>
+<td>Saber qué funciones se usan, cuánta gente vuelve y dónde se atasca, para mejorar la app</td>
+<td>Interés legítimo — art. 6.1.f</td>
+</tr>
+<tr>
+<td>Visitas y clics en gramo.dev</td>
+<td>Saber qué redes sociales traen visitas y descargas</td>
+<td>Interés legítimo — art. 6.1.f</td>
+</tr>
+</tbody>
 </table>
 </div>
 
@@ -195,7 +231,10 @@ como encargados del tratamiento por cuenta nuestra (además de Google y Apple, q
 suscripción por su cuenta, como se explica más abajo):</p>
 
 <h3>Supabase — base de datos y autenticación</h3>
-<p>Aloja tu cuenta y la copia sincronizada de tus datos. Los servidores están en
+<p>Aloja tu cuenta, la copia sincronizada de tus datos y las estadísticas de uso de la app y de la web.
+Como cualquier servidor, guarda durante unos días un registro técnico de cada petición que
+recibe, con la dirección IP desde la que llega, para la seguridad y el funcionamiento del
+servicio; nosotros no lo usamos para las estadísticas. Los servidores están en
 <strong>Irlanda (AWS, región eu-west-1)</strong>, es decir, dentro de la Unión Europea.
 No hay transferencia internacional por este concepto.</p>
 
@@ -282,7 +321,11 @@ propios, según sus políticas de privacidad; nosotros no accedemos a ellos.</p>
   Gramín sabe de ti», retires el permiso (las alergias) o borres la cuenta.</li>
   <li><strong>Historial del chat de Gramín:</strong> solo en tu móvil, los últimos 40
   mensajes. Se borra al empezar una conversación nueva o al cerrar la sesión.</li>
-  <li><strong>Informes de fallos:</strong> Sentry los conserva 90 días y después los
+  <li><strong>Estadísticas de uso y visitas a la web:</strong> 24 meses; después se borran.
+Si borras tu cuenta, tus registros dejan de estar asociados a tu usuario en ese mismo
+momento y solo conservan el código aleatorio del dispositivo, con el que no podemos saber
+quién eres.</li>
+<li><strong>Informes de fallos:</strong> Sentry los conserva 90 días y después los
   elimina automáticamente.</li>
   <li><strong>Sugerencias:</strong> se conservan mientras sean útiles para el producto.
   Las que envías con la sesión iniciada quedan asociadas a tu usuario y <strong>se eliminan
@@ -306,6 +349,8 @@ en cualquier momento, sin tener que pedírnoslo.</p>
 
 <p>Para el resto, escribe a <a href="mailto:dviidcf@gmail.com">dviidcf@gmail.com</a>.
 Responderemos en el plazo máximo de un mes.</p>
+<p>Si no quieres que la app apunte estadísticas de uso, puedes oponerte escribiéndonos:
+borraremos los registros asociados a tu cuenta.</p>
 
 <p>Si consideras que no hemos atendido tu solicitud correctamente, puedes reclamar ante la
 <strong>Agencia Española de Protección de Datos</strong> (<a href="https://www.aepd.es">www.aepd.es</a>),
